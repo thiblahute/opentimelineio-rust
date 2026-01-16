@@ -1,0 +1,6 @@
++clip /path/to/intro.mp4 duration=5.0 layer=0 \
++clip /path/to/main_content.mp4 inpoint=10.0 duration=60.0 layer=0 \
++clip /path/to/b-roll.mp4 duration=10.0 layer=1 \
++title "Welcome to the Show" duration=3.0 layer=2 \
++clip /path/to/outro.mp4 duration=5.0 layer=0 \
++test-clip smpte duration=2.0 layer=0

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "otio-ges-adapter"
+version = "0.1.0"
+description = "OTIO adapter for GES launch timeline description format"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT OR Apache-2.0" }
+dependencies = ["opentimelineio>=0.15"]
+
+[project.entry-points."opentimelineio.plugins"]
+otio_ges_adapter = "otio_ges_adapter"
+
+[tool.maturin]
+features = ["pyo3/extension-module"]
+python-source = "."
+module-name = "otio_ges_adapter._native"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]

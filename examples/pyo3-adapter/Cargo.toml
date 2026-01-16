@@ -1,0 +1,14 @@
+[package]
+name = "otio-ges-adapter"
+version = "0.1.0"
+edition = "2021"
+description = "OTIO adapter for GES launch timeline description format"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "otio_ges_adapter"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["extension-module"] }
+otio-rs = { path = "../.." }
